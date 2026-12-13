@@ -1,19 +1,40 @@
-## SCREENSHOT APLIKASI
+# NUSAKAMPUS
 
-### 1. BERANDA
-![BERANDA](screenshots/BERANDA.png)
+Aplikasi informasi kampus berbasis Flutter untuk membantu mahasiswa melihat jadwal kuliah, mengelola tugas, dan membaca pengumuman kampus.
 
-### 2. JADWAL KULIAH
-![JADWAL KULIAH](screenshots/JADWAL_KULIAH.png)
+## FITUR APLIKASI
 
-### 3. DAFTAR TUGAS SEBELUM DICENTANG
-![DAFTAR TUGAS SEBELUM DICENTANG](screenshots/DAFTAR_TUGAS_SEBELUM_DICENTANG.png)
+1. BERANDA
+   Menampilkan jadwal kuliah dan tugas yang belum selesai.
 
-### 4. DAFTAR TUGAS SETELAH DICENTANG
-![DAFTAR TUGAS SETELAH DICENTANG](screenshots/DAFTAR_TUGAS_SETELAH_DICENTANG.png)
+2. JADWAL KULIAH
+   Menampilkan jadwal perkuliahan berdasarkan hari Senin sampai Jumat.
 
-### 5. BERANDA SETELAH TUGAS DICENTANG
-![BERANDA SETELAH TUGAS DICENTANG](screenshots/BERANDA_SETELAH_TUGAS_DICENTANG.png)
+3. DAFTAR TUGAS
+   Menampilkan tugas yang belum selesai dan tugas yang sudah selesai. Mahasiswa dapat mengubah status tugas melalui checkbox.
 
-### 6. PENGUMUMAN
-![PENGUMUMAN](screenshots/PENGUMUMAN.png)
+4. PENGUMUMAN
+   Menampilkan informasi dan pengumuman kampus.
+
+## ARSITEKTUR APLIKASI
+
+Aplikasi menggunakan Layered Architecture yang terdiri dari:
+- View
+- ViewModel
+- Repository
+- Service
+- Model
+
+## TEKNOLOGI YANG DIGUNAKAN
+
+- Flutter
+- Dart
+- Provider
+
+## PENGUJIAN
+
+Perintah pengujian:
+
+```bash
+flutter analyze
+flutter test
