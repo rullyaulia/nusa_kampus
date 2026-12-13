@@ -1,19 +1,19 @@
-## Screenshot Aplikasi
+## SCREENSHOT APLIKASI
 
-### 1. Beranda
-![Beranda](screenshots/BERANDA.PNG)
+### 1. BERANDA
+![BERANDA](screenshots/BERANDA.png)
 
-### 2. Jadwal Kuliah
-![Jadwal Kuliah](screenshots/JADWAL_KULIAH.PNG)
+### 2. JADWAL KULIAH
+![JADWAL KULIAH](screenshots/JADWAL_KULIAH.png)
 
-### 3. Daftar Tugas Sebelum Dicentang
-![Daftar Tugas Sebelum Dicentang](screenshots/DAFTAR_TUGAS_SEBELUM_DICENTANG.PNG)
+### 3. DAFTAR TUGAS SEBELUM DICENTANG
+![DAFTAR TUGAS SEBELUM DICENTANG](screenshots/DAFTAR_TUGAS_SEBELUM_DICENTANG.png)
 
-### 4. Daftar Tugas Setelah Dicentang
-![Daftar Tugas Setelah Dicentang](screenshots/DAFTAR_TUGAS_SETELAH_DICENTANG.PNG)
+### 4. DAFTAR TUGAS SETELAH DICENTANG
+![DAFTAR TUGAS SETELAH DICENTANG](screenshots/DAFTAR_TUGAS_SETELAH_DICENTANG.png)
 
-### 5. Beranda Setelah Tugas Dicentang
-![Beranda Setelah Tugas Dicentang](screenshots/BERANDA_SETELAH_TUGAS_DICENTANG.PNG)
+### 5. BERANDA SETELAH TUGAS DICENTANG
+![BERANDA SETELAH TUGAS DICENTANG](screenshots/BERANDA_SETELAH_TUGAS_DICENTANG.png)
 
-### 6. Pengumuman
-![Pengumuman](screenshots/PENGUMUMAN.PNG)
+### 6. PENGUMUMAN
+![PENGUMUMAN](screenshots/PENGUMUMAN.png)
